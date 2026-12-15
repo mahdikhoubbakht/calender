@@ -1685,8 +1685,8 @@
         "date": "1405-09-25",
         "events": [
             {
-                "description": "روز پژوهش",
-                "is_holiday": false
+                "description": "روز کردن مجید",
+                "is_holiday": true
             }
         ],
         "is_holiday": false
